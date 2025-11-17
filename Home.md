@@ -1,1 +1,1 @@
-Welcome to the exam-practice wiki!
+Домашняя страница практического задания к экзамену
